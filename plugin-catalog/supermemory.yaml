@@ -1,9 +1,12 @@
 name: supermemory
 repo: https://github.com/supermemoryai/hermes-supermemory
-sha: 91405dd00fdf2a0b3515b25c25557598f6793299
-version: "1.0.1"
+sha: a8f360166419958ce77b876c69f7be3bf0716d67
+version: "2.0.0"
 description: Supermemory semantic long-term memory provider — profile recall, semantic search, explicit
-  memory tools, and per-turn conversation capture. Maintained by Supermemory; the same provider that shipped in-tree.
+  memory tools, and per-turn conversation capture into one document per conversation. Maintained by Supermemory.
+  Disclosure — sends recall queries, completed turns and memory-tool calls to api.supermemory.ai (or the base_url
+  you configure for self-hosted Supermemory); reads SUPERMEMORY_API_KEY through Hermes; no background process,
+  no self-update, no telemetry.
 maintainer: supermemoryai
 tier: community
 category: memory

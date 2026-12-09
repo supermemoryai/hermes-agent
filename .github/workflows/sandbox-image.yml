@@ -45,10 +45,10 @@ jobs:
       matrix:
         include:
           - arch: amd64
-            runner: blacksmith-32vcpu-ubuntu-2404
+            runner: peak-ubuntu-24.04-16
             platform: linux/amd64
           - arch: arm64
-            runner: blacksmith-32vcpu-ubuntu-2404-arm
+            runner: peak-ubuntu-24.04-arm-16
             platform: linux/arm64
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 45
@@ -83,10 +83,10 @@ jobs:
       matrix:
         include:
           - arch: amd64
-            runner: blacksmith-32vcpu-ubuntu-2404
+            runner: peak-ubuntu-24.04-16
             platform: linux/amd64
           - arch: arm64
-            runner: blacksmith-32vcpu-ubuntu-2404-arm
+            runner: peak-ubuntu-24.04-arm-16
             platform: linux/arm64
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 30
@@ -134,7 +134,7 @@ jobs:
     # GitHub-hosted with docker/setup-buildx-action, as before the runner migration: on
     # Blacksmith `imagetools create` cannot commit a manifest list to Docker Hub (404 on the
     # index commit, any buildx version): v0.22.3 rc.1-rc.4 died on it in the versioned manifest.
-    runs-on: ubuntu-latest
+    runs-on: peak-ubuntu-24.04-4
     timeout-minutes: 10
     environment: container-publish
     steps:
